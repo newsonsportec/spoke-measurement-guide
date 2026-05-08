@@ -21,6 +21,10 @@
       font-family: Arial, Helvetica, sans-serif;
     }
 
+    body {
+      overflow-x: hidden;
+    }
+
     .page {
       width: 100%;
       min-height: 100vh;
@@ -31,6 +35,7 @@
     }
 
     .image-wrapper {
+      position: relative;
       width: 100%;
       max-width: 1600px;
       margin: 0 auto;
@@ -41,17 +46,59 @@
       height: auto;
       display: block;
     }
+
+    /*
+      Invisible clickable button area.
+      It is placed over the "VIEW SPOKE SPECIFICATION" button
+      at the bottom-right of your image.
+    */
+    .view-spoke-specification-link {
+      position: absolute;
+      left: 69.5%;
+      top: 91.7%;
+      width: 25.8%;
+      height: 5.3%;
+      display: block;
+      cursor: pointer;
+      border-radius: 12px;
+      text-decoration: none;
+    }
+
+    .view-spoke-specification-link:hover {
+      background: rgba(164, 255, 0, 0.12);
+      box-shadow: 0 0 26px rgba(164, 255, 0, 0.75);
+    }
+
+    @media (max-width: 768px) {
+      .view-spoke-specification-link {
+        left: 69.5%;
+        top: 91.7%;
+        width: 25.8%;
+        height: 5.3%;
+      }
+    }
   </style>
 </head>
 
 <body>
   <main class="page">
     <div class="image-wrapper">
+
       <img
         src="spokemeasurement.png"
         alt="Newson Sportec Spoke Measurement Guide"
         class="main-image"
       />
+
+      <a
+        class="view-spoke-specification-link"
+        href="https://newsonsportec.wixsite.com/wheelparts/spokeandnipple"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="View Spoke Specification"
+        title="View Spoke Specification"
+      ></a>
+
     </div>
   </main>
 </body>
